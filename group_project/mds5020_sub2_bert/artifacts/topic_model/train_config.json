@@ -1,0 +1,13 @@
+{
+  "model_name": "./pretrained/rbt3",
+  "max_length": 96,
+  "batch_size": 32,
+  "lr": 4e-05,
+  "epochs": 3,
+  "warmup_ratio": 0.1,
+  "weight_decay": 0.01,
+  "label_smoothing": 0.05,
+  "seed": 42,
+  "bf16": true,
+  "class_weights": false
+}

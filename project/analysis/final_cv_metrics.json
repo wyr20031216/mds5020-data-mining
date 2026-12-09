@@ -1,0 +1,54 @@
+{
+  "model": "XGBoost",
+  "params": {
+    "n_estimators": 400,
+    "learning_rate": 0.05,
+    "max_depth": 3,
+    "min_child_weight": 5,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 5.0,
+    "tree_method": "hist",
+    "n_jobs": -1,
+    "eval_metric": "logloss",
+    "random_state": 42
+  },
+  "seed": 42,
+  "n_folds": 5,
+  "fold_auc": [
+    0.800322,
+    0.814271,
+    0.792608,
+    0.801044,
+    0.808499
+  ],
+  "cv_auc_mean": 0.8033491345028498,
+  "cv_auc_std": 0.007425150537704894,
+  "fold_profit": [
+    19160,
+    21860,
+    18860,
+    21160,
+    20760
+  ],
+  "fold_n_targeted": [
+    787,
+    787,
+    787,
+    787,
+    787
+  ],
+  "fold_sizes": [
+    5250,
+    5249,
+    5249,
+    5249,
+    5249
+  ],
+  "cv_profit_per_client": 3.878695007665859,
+  "cv_profit_scaled_8000": 31029.560061326873,
+  "strategy": "按预测概率降序联系前 15% (1200/8000); CV 显示前 15% 边际期望利润为正, 预算用满最优",
+  "test_n_targeted": 1200,
+  "test_score_min_targeted": 0.2040064036846161,
+  "test_score_max_nontargeted": 0.20366181433200836
+}

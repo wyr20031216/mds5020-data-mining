@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# 服务器运维脚本(含 SSH 凭据, 严禁入库)
+group_project/server_*.py
+
+# 模型权重(超过 GitHub 100MB 单文件限制或体积过大, 训练脚本可再生)
+*.safetensors
+*.bin
+*.h5
+*.msgpack
+group_project/mds5020_sub2_bert/pretrained/
+group_project/rbt3_fix/
+
+# 二进制中间产物
+*.npz
+
+# 压缩包
+*.zip
